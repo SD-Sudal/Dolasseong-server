@@ -30,7 +30,8 @@
     },
     {
       "path": "servers.dat",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/Dolasseong-server/refs/heads/main/servers.dat"
+      "url": "https://raw.githubusercontent.com/SD-Sudal/Dolasseong-server/refs/heads/main/servers.dat",
+      "overwrite": false
     }
   ]
 }
