@@ -1,32 +1,32 @@
 {
   "files": [
     {
-      "path": "mods/fabric-api-0.141.6+1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/fabric-api-0.141.6+1.21.11.jar"
+      "path": "mods/fabric-api.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/fabric-api.jar"
     },
     {
-      "path": "mods/iris-fabric-1.10.8+mc1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/iris-fabric-1.10.8+mc1.21.11.jar"
+      "path": "mods/iris-fabric.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/iris-fabric.jar"
     },
     {
-      "path": "mods/sodium-fabric-0.8.14+mc1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/sodium-fabric-0.8.14+mc1.21.11.jar"
+      "path": "mods/sodium-fabric.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/sodium-fabric.jar"
     },
     {
-      "path": "mods/konkrete_fabric_1.9.18_MC_1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/konkrete_fabric_1.9.18_MC_1.21.11.jar"
+      "path": "mods/konkrete_fabric.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/konkrete_fabric.jar"
     },
     {
-      "path": "mods/voicechat-fabric-1.21.11-2.6.22.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/voicechat-fabric-1.21.11-2.6.22.jar"
+      "path": "mods/voicechat-fabric.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/voicechat-fabric.jar"
     },
     {
-      "path": "mods/justzoom_fabric_3.1.0_MC_1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/justzoom_fabric_3.1.0_MC_1.21.11.jar"
+      "path": "mods/justzoom_fabric.jar",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/mods/justzoom_fabric.jar"
     },
     {
-      "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
-      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/shaderpacks/ComplementaryUnbound_r5.9.3.zip"
+      "path": "shaderpacks/ComplementaryUnbound.zip",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/doratseong-modpack/main/shaderpacks/ComplementaryUnbound.zip"
     }
   ]
 }
