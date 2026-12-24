@@ -27,6 +27,10 @@
     {
       "path": "shaderpacks/ComplementaryUnbound.zip",
       "url": "https://raw.githubusercontent.com/SD-Sudal/Dolasseong-server/main/shaderpacks/ComplementaryUnbound.zip"
+    },
+    {
+      "path": "servers.dat",
+      "url": "https://raw.githubusercontent.com/SD-Sudal/Dolasseong-server/refs/heads/main/servers.dat",
     }
   ]
 }
